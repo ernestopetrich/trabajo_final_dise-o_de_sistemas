@@ -1,0 +1,151 @@
+<!--
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Bonvino</title>
+
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> 
+    </head>
+    
+    <body style="font-family: Arial, Helvetica, sans-serif">
+        <header>
+            <nav class="navbar fixed-top navbar-expand-lg navbar-static-top" style="background-color: #6a040f">
+                <div class="container-fluid">
+                    <a class="navbar-brand" style="color: white" href="index.html">Gestor Bonvino</a>
+                    <button
+                        class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarNav"
+                        aria-controls="navbarNav"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </nav>
+        </header>
+        <div class="container" style="margin-top: 70px">
+            <a type="button" class="btn" style="background-color: #6a040f; color: white" href="bodegasDesactualizadas.html">Actualizar Bodegas</a>
+        </div>
+        <div class="container" style="margin-top: 70px">
+            <a type="button" class="btn" style="background-color: #6a040f; color: white" href="bodegasActualizadas.html">Ver Bodegas</a>
+        </div>
+        <br>
+        <br>
+        <footer
+            class="footer-dark bg-dark text-light justify-content-between align-items-center py-3 border-top">
+            <span class="m-3 mb-3 mb-md-0">
+                © 2024 Grupo 8, DSI, UTN FRC, Córdoba, Argentina.
+            </span>
+        </footer>
+    </body>
+</html>
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Bonvino</title>
+
+        <!-- Incluyendo Bootstrap CSS desde CDN -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+        <!-- Incluyendo Bootstrap JS desde CDN -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+        <!-- Estilos adicionales -->
+        <style>
+            body, html {
+                height: 100%;
+                margin: 0;
+                display: flex;
+                flex-direction: column;
+                font-family: Arial, Helvetica, sans-serif;
+                background-color: #f5f5f5;
+            }
+
+            .content {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                padding: 20px;
+            }
+
+            .navbar-brand {
+                font-family: Arial, Helvetica, sans-serif;
+            }
+
+            footer {
+                width: 100%;
+                background-color: #343a40;
+                color: white;
+                text-align: center;
+                padding: 10px 0;
+            }
+        </style>
+    </head>
+    
+    <body style="font-family: Arial, Helvetica, sans-serif;">
+        <!-- Inicio del header y navegación -->
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-dark fixed-top" style="background-color: #6a040f;">
+                <div class="container-fluid">
+                    <!-- Nombre de la marca o título -->
+                    <a class="navbar-brand" href="http://localhost:8080/pantalla/index.html" style="color: white;">Gestor Bonvino</a>
+                    <!-- Botón de navegación responsiva -->
+                    <button
+                        class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarNav"
+                        aria-controls="navbarNav"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <!-- Elementos de navegación colapsables -->
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="http://localhost:8080/pantalla/importarActualizacionVinos" style="color: white;">Actualizar Bodegas</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <!-- Fin del header y navegación -->
+
+        <!-- Contenido principal -->
+        <main class="content">
+            <div class="text-center">
+                <h1>Bienvenido a Gestor Bonvino</h1>
+                <p>Utilice el menú de navegación para acceder a las funcionalidades disponibles.</p>
+            </div>
+        </main>
+        <!-- Fin del contenido principal -->
+
+        <!-- Inicio del footer -->
+        <footer class="footer-dark">
+            <div class="container">
+                <div class="row">
+                    <div class="col text-center">
+                        <span>© 2024 Grupo 8, DSI, UTN FRC, Córdoba, Argentina.</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- Fin del footer -->
+    </body>
+</html>
+
+
+
+
